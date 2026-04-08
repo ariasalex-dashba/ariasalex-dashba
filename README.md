@@ -1,21 +1,31 @@
 # Hi, I'm Alex Arias 👋  
 
-**Founder of Eteris Life | Building digital legacies with advanced storytelling tech**  
+**Technology Delivery Leader | Founder of Eteris Life | Building purposeful digital platforms**  
 
-I am a tech strategist and delivery leader with 20+ years of experience in IT, product development, and governance.  
-Today, my focus is on **Eteris Life** — a platform dedicated to helping people preserve their stories, voices, and memories so that future generations can connect with them in meaningful ways.  
+I am a tech strategist and delivery leader with 20+ years of experience across enterprise IT, product development, and governance.  
+My work sits at the intersection of **technology, delivery, and purpose-driven platforms** — combining corporate leadership with hands-on product building.
 
-🔹 At [Eteris Life](https://eteris.life), we are shaping the future of **digital legacy** through advanced storytelling technology.  
-🔹 My background spans **enterprise IT, cloud, AI integration, and product strategy**, which I now channel into building tools that last and make an impact.  
-🔹 Passionate about **tech with purpose**, I believe technology should not just solve problems but also **amplify human stories**.  
+Today, my focus spans three active initiatives:
+
+🔹 At [Eteris Life](https://eteris.life), I am building a platform for **digital legacy and AI-powered storytelling**, enabling people to preserve their voice, memories, and identity for future generations.  
+🔹 At [Panorama Electoral](https://www.panoramaelectoral.com), I develop a **data-driven electoral intelligence platform**, combining polling aggregation, trend analysis, and probabilistic modelling to make complex political data accessible and transparent.  
+🔹 At [Dashba](https://dashba.com.au), I am evolving a **digital marketplace for out-of-home advertising**, connecting businesses with physical advertising opportunities in a streamlined way.  
+
+Alongside these ventures, I bring extensive experience leading **large-scale delivery across enterprise environments**, driving alignment between strategy, governance, and execution across cross-functional teams.
+
+🔹 Background across **cloud platforms, AI integration, data systems, and product strategy**  
+🔹 Experience operating at **portfolio and value-stream level delivery**  
+🔹 Focused on building **scalable, meaningful, and enduring technology**
 
 ---
 
 ### 🌐 Connect with me
-- 🌱 Explore the project: [eteris.life](https://eteris.life)  
-- 💼 Learn more about my work: [alexarias.com.au](https://alexarias.com.au)  
-- 📰 Corporate and marketing site: [eteris.com.au](https://eteris.com.au)  
+- 🌱 Explore Eteris: [eteris.life](https://eteris.life)  
+- 🗳️ View Panorama Electoral: [panoramaelectoral.com](https://www.panoramaelectoral.com)  
+- 📊 Discover Dashba: [dashba.com.au](https://dashba.com.au)  
+- 💼 More about my work: [alexarias.com.au](https://alexarias.com.au)  
+- 📰 Corporate site: [eteris.com.au](https://eteris.com.au)  
 
 ---
 
-✨ Always building with a vision for **what endures beyond us**.  
+Building platforms that are not only functional — but **meaningful, transparent, and lasting**.

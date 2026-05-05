@@ -9,7 +9,7 @@ Today, my focus spans three active initiatives:
 
 🔹 At [Eteris Life](https://eteris.life), I am building a platform for **digital legacy and AI-powered storytelling**, enabling people to preserve their voice, memories, and identity for future generations.  
 🔹 At [Panorama Electoral](https://www.panoramaelectoral.com), I develop a **data-driven electoral intelligence platform**, combining polling aggregation, trend analysis, and probabilistic modelling to make complex political data accessible and transparent.  
-🔹 At [Dashba](https://dashba.com.au), I am evolving a **digital marketplace for out-of-home advertising**, connecting businesses with physical advertising opportunities in a streamlined way.  
+🔹 At [Dashba](https://dashba.com.au), I am evolving a **digital marketplace for website design and developing**, helping individuals and businesses with online opportunities in a streamlined way.  
 
 Alongside these ventures, I bring extensive experience leading **large-scale delivery across enterprise environments**, driving alignment between strategy, governance, and execution across cross-functional teams.
 
